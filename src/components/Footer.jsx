@@ -7,7 +7,7 @@ const Footer = () => {
   return (
     <footer className="bg-[#0b0f14] text-zinc-400 pt-16 pb-7 px-12 border-white/5">
       <div className="max-w-7xl mx-auto">
-        
+         {/* // */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
           <div className="md:col-span-2 space-y-6">
             <div className="flex items-center gap-2">

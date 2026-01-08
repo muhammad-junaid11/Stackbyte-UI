@@ -9,7 +9,7 @@ const Hero = () => {
       <div className="absolute right-[-5%] top-1/2 -translate-y-1/2 size-140 opacity-50 pointer-events-none">
         <div className="absolute inset-0 border border-cyan-500 rounded-full animate-[pulse_4s_ease-in-out_infinite]"></div>
       </div>
-
+ {/* // */}
       <div className="max-w-7xl mx-auto px-6 w-full flex flex-col md:flex-row items-center gap-12 relative z-10">
         
         <div className="md:flex-3 w-full">

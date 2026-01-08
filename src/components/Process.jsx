@@ -58,6 +58,7 @@ export default function ProcessHero() {
                     {item.icon}
                   </svg>
                 </div>
+                 {/* // */}
 
                 <h3 className="text-xl font-extrabold mb-3">{item.title}</h3>
 

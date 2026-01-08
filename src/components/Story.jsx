@@ -32,7 +32,7 @@ const Story = () => {
       </div>
 
       <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-start relative z-10">
-        
+        {/* // */}
         
         <div className="space-y-8">
           <h2 className="text-5xl md:text-5xl font-black leading-tight">
@@ -75,12 +75,13 @@ const Story = () => {
                     }`}>
                       {exp.status}
                     </span>
+
                     <span className="text-gray-600">
                       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-bold mb-2 group-hover:text-cyan-400 transition-colors">{exp.role}</h3>
+                  <h3 className="text-xl font-bold mb-1 group-hover:text-cyan-400 transition-colors">{exp.role}</h3>
                   <p className="text-gray-500 text-sm mb-4">{exp.company}</p>
                   <p className="text-gray-400 text-sm leading-relaxed">{exp.description}</p>
                 </div>

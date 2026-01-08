@@ -136,7 +136,7 @@ const Expertise = () => {
               {current.icon}
             </div>
           </div>
-
+ {/* // */}
           <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex gap-4 bg-black/60 backdrop-blur-xl px-6 py-3 rounded-full border border-white/10 z-50">
             {slides.map((slide, idx) => (
               <button
@@ -152,6 +152,7 @@ const Expertise = () => {
                     : 'bg-zinc-600 hover:bg-zinc-400'
                 }`}
               />
+              
             ))}
           </div>
         </div>

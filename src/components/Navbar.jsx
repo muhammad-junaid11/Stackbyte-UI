@@ -29,6 +29,7 @@ const Navbar = () => {
             stackbyte<span className="text-cyan-400"><br/>.dev</span>
           </span>
         </div>
+         {/* // */}
 
         <div className="hidden md:flex items-center gap-10 text-gray-300 text-sm font-medium ">
           <a href="#" className="hover:text-white transition">
