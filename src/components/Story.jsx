@@ -80,7 +80,7 @@ const Story = () => {
                     </span>
                   </div>
 
-                  <h3 className="text-xl font-bold mb-1 group-hover:text-cyan-400 transition-colors">{exp.role}</h3>
+                  <h3 className="text-xl font-bold mb-2 group-hover:text-cyan-400 transition-colors">{exp.role}</h3>
                   <p className="text-gray-500 text-sm mb-4">{exp.company}</p>
                   <p className="text-gray-400 text-sm leading-relaxed">{exp.description}</p>
                 </div>
